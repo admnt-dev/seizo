@@ -1,0 +1,4 @@
+# Each stage owns its dependencies. The renderer needs only the standard library and FFmpeg.
+-r requirements/script.txt
+-r requirements/voice.txt
+-r requirements/scenes.txt
